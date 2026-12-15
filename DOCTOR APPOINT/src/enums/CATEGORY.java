@@ -1,0 +1,6 @@
+package enums;
+
+public enum CATEGORY {
+    CARDIOLOGIST, DERMATOLOGY, ORTHOPEDIC, GENERAL_PHYSICIAN
+
+}
